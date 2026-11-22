@@ -1,9 +1,9 @@
 @echo off
 setlocal
 chcp 65001 >nul
-title Cortex 2.0 - Yure Digital
+title Cortex 2.2 - Yure Digital
 cd /d "%~dp0"
-echo Cortex 2.0 - Instalacao e atualizacao
+echo Cortex 2.2 - Instalacao e atualizacao
 echo Propriedade da Yure Digital. Compartilhamento sem autorizacao proibido.
 echo.
 if not exist "%~dp0install.ps1" (

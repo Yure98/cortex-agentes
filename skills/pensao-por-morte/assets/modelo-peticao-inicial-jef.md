@@ -38,7 +38,7 @@ Rol de testemunhas: [nome, qualificação, endereço].
 ## VI. Dos pedidos
 a) concessão da tutela de urgência para implantação imediata;
 b) ao final, procedência para condenar o INSS a conceder a pensão por morte, DIB em [ ], com
-   pagamento dos atrasados corrigidos e acrescidos de juros na forma da EC 113/2021;
+   pagamento dos atrasados com correção e juros pelos critérios vigentes em cada período, na forma do Manual de Cálculos da Justiça Federal;
 c) subsidiariamente, concessão pelo prazo do art. 77, §2º, V, "b";
 d) justiça gratuita e prioridade de tramitação;
 e) intimações em nome do advogado subscritor.

@@ -1,3 +1,5 @@
+> Modelo histórico. A conta de atrasados deste arquivo usa critério antigo. Para correção e juros, ver `.cortex/parametros.md`.
+
 > MATERIAL HISTÓRICO DE APOIO: não copiar fatos, identificadores, valores, respostas sugeridas ou conclusões como se pertencessem ao caso atual. Conferir cada fonte e vigência. Usar o roteiro neutro de `../roteiros-atendimento.md`; nenhuma meta de pontuação autoriza conduzir respostas.
 
 # Petição Inicial — PCD Deficiência Psíquica

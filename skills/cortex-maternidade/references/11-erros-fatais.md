@@ -22,7 +22,7 @@ Leia antes de protocolar qualquer coisa. Cada item aqui corresponde a caso perdi
 | 9 | Aceitar 14 dias em caso de natimorto | Perda de 106 dias | Checar certidão de óbito fetal |
 | 10 | Não pedir a DIB no fato gerador | Atrasados menores | Pedido expresso na inicial |
 | 11 | Não verificar internação prolongada | Perda da regra da Lei 15.222/2025 | Pergunta obrigatória na entrevista |
-| 12 | Cumular Selic com INPC após 09/12/2021 | Impugnação e atraso na RPV | EC 113/2021: Selic única |
+| 12 | Somar outro índice à Selic entre dez/2021 e ago/2025, ou manter a Selic única a partir de set/2025 | Impugnação e atraso na RPV | Manual da Justiça Federal, item 4.3 (`.cortex/parametros.md`) |
 | 13 | Não fazer a varredura do Passo 3 | Cliente sai com 1 pedido quando tinha 3 | `10-teses-e-gaps.md` sempre |
 
 ## Erros de argumentação

@@ -1,10 +1,24 @@
-# Cortex 2.2.0 — Yure Digital
+# Cortex 2.3.0 | Yure Digital
+
+## Novidades da 2.3.0, de 28/12/2026
+
+- **O escritório vem primeiro.** Na instalação e no primeiro acesso, o Cortex pede nome, OAB, vara mais frequente, papel timbrado, contatos e peças de referência. O comando `/configurar` altera tudo depois.
+- **Peças em Word no papel timbrado.** Minuta com pendência sai identificada como minuta, com os trechos a preencher em amarelo.
+- **Parâmetros por ano.** Mínimo, pontos e idade de 2027. O teto de 2027 segue pendente até sair a portaria.
+- **Atrasados com o critério atual.** INPC e taxa legal a partir de setembro de 2025. Antes, o pacote mantinha a Selic única até o pagamento.
+- **Correções de cálculo.** Renda do BPC, pedágio de 100% e idade mínima da especial depois da ADI 6309.
+- **Mudanças recentes.** Período de graça (Tema 1.352/STJ), reanálise do Atestmed, novo requerimento ao INSS e salário-paternidade.
+- **Instalador novo.** `INSTALAR-CORTEX.bat` prepara o computador. No Windows, as skills passam a chamar o Python que foi realmente encontrado.
+
+Ainda não há calculadora de atrasados: o Cortex aponta o critério e os dados.
+
+# Histórico: Cortex 2.2.0
 
 Pacote proprietário de IA previdenciária para Claude Code: **treze especialistas e o coordenador `/prev`**.
 
 ## Instalação e atualização
 
-Baixe `Cortex-2.2.0.zip`, extraia a pasta inteira e abra `INSTALAR-CORTEX-WINDOWS.cmd` no Windows. Mac/Linux: `bash install.sh`. O mesmo instalador serve para primeira instalação e atualização.
+Extraia a pasta inteira e abra `INSTALAR-CORTEX.bat` no Windows. Mac/Linux: `bash install.sh`. O mesmo instalador serve para primeira instalação e atualização.
 
 - Verifica Python 3.10+ e orienta sobre pré-requisitos.
 - Identifica pastas e comandos oficiais existentes no destino e substitui integralmente pelo Cortex 2.2.

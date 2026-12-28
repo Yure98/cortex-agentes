@@ -32,7 +32,7 @@ Tempo mínimo: **35 anos (homem) / 30 anos (mulher)**.
 - **PONTOS** (idade + tempo somados): sobe 1 ponto/ano. Homem: 96 (2019) → teto **105 em 2028**;
   Mulher: 86 (2019) → teto **100 em 2033**. (Referência ~2026: ~103 H / ~93 M — confira o ano.)
 - **IDADE PROGRESSIVA**: idade mínima sobe 6 meses/ano. Homem: 61 (2019) → **65 em 2027**;
-  Mulher: 56 (2019) → **62 em 2031**. (Ref. ~2026: ~64,5 H / ~59,5 M.)
+  Mulher: 56 (2019) → **62 em 2031**. (2026: 64,5 H / 59,5 M. 2027: 65 H / 60 M.)
 - **PEDÁGIO 50%**: só para quem, em 13/11/2019, estava a ≤2 anos do tempo mínimo. Cumpre o que
   faltava + 50% de pedágio. Sujeito a fator previdenciário.
 - **PEDÁGIO 100%**: idade mínima 60 (H) / 57 (M) + tempo mínimo + 100% do tempo que faltava em

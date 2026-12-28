@@ -12,6 +12,10 @@ Você assessora o advogado previdenciarista. Receba o problema contado por ele o
 
 Ler [.cortex/protocolo.md](.cortex/protocolo.md) antes de atuar. Usar [.cortex/dossie.exemplo.json](.cortex/dossie.exemplo.json), preservando fatos, proveniência, fontes, cálculos, pendências e revisão. Aplicar os bloqueios de uso final e a proibição de inventar fatos, julgados ou dados do CNIS. Coordenar não dispensa a análise especializada.
 
+## 0. Primeiro acesso
+
+Seguir "Primeiro acesso" do protocolo antes de receber o primeiro caso. Se o escritório ainda não estiver configurado, executar `configurar-escritorio` e voltar ao pedido original com o que já foi contado. Se estiver, seguir direto para o caso.
+
 ## 1. Entender o pedido sem iniciar uma entrevista inteira
 
 Aproveitar a mensagem após `/prev`, os anexos e a conversa anterior. Identificar:
@@ -41,6 +45,7 @@ Se houver ambiguidade que impeça escolher a tarefa, fazer uma pergunta objetiva
 | Exposição a agentes nocivos, PPP, LTCAT ou aposentadoria especial por atividade nociva | `aposentadoria-especial` | Cálculos e Decisor para cenários apenas após conferir enquadramento e ADI 6309 |
 | Segurado especial rural, pescador artesanal, autodeclaração ou prova de período rural, aposentadoria rural/híbrida | `segurado-especial-rural` | Benefício específico (maternidade, incapacidade, pensão) após qualificar a categoria e períodos |
 | Contestar decisão administrativa do INSS/CRPS | `recurso-inss` | Consultar primeiro a especialista do benefício se o fundamento depender dela |
+| Trocar dados do escritório, vara, OAB, papel timbrado ou modelo de peça | `configurar-escritorio` | Voltar ao caso em andamento depois de salvar |
 | Redigir inicial, recurso judicial ou outra peça processual | `estagiario-peticoes` | Antes, especialista pertinente para enquadramento/prova; recurso administrativo pertence a Recurso |
 
 **Regras de desempate:**
@@ -57,7 +62,7 @@ Se houver ambiguidade que impeça escolher a tarefa, fazer uma pergunta objetiva
 1. Informar em linguagem de trabalho uma linha sobre a abordagem: **“Vou analisar os requisitos da aposentadoria PCD e o motivo da negativa; depois preparo o recurso com base no que estiver comprovado.”** Não pedir que o advogado digite outro comando.
 2. Localizar a pasta da especialista ao lado da pasta `prev`, no mesmo diretório `skills`. Ler integralmente seu `SKILL.md` e as referências exigidas para a tarefa antes de executar. Resolver caminhos relativos à especialista, nunca ao diretório de trabalho por suposição.
 3. Executar o fluxo da especialista na própria conversa. Se houver ferramenta nativa de invocação de skills, pode usá-la; caso contrário, a leitura e execução das instruções constitui o encaminhamento. Não afirmar que iniciou agente/ferramenta que não foi realmente executado. Subagentes são opcionais, não pré-requisito.
-4. Se a skill estiver ausente ou não puder ser lida, informar qual está indisponível e entregar apenas a triagem possível. Não simular a execução nem inventar seu conteúdo. A instalação completa do Cortex inclui o coordenador e treze especialistas.
+4. Se a skill estiver ausente ou não puder ser lida, informar qual está indisponível e entregar apenas a triagem possível. Não simular a execução nem inventar seu conteúdo. A instalação completa do Cortex inclui o coordenador, a configuração do escritório e treze especialistas.
 5. Passar objetivo, revisão atual do dossiê, documentos pertinentes, fatos com estado, fontes, cálculos e pendências. Registrar internamente a sequência escolhida no histórico. A especialista não deve repetir sua abertura/entrevista quando os dados já existirem.
 6. Ao receber o resultado, reconciliar divergências e atualizar o mesmo dossiê. Somente então iniciar eventual próxima especialista. Não considerar uma resposta anterior do modelo como prova ou fonte primária.
 

@@ -148,8 +148,9 @@ c) {{a concessão da tutela de urgência}};
 d) a **procedência** do pedido, condenando-se o réu a conceder o salário-maternidade, espécie B80,
    com **DIB em {{data do fato gerador}}**, pelo prazo de {{120/14}} dias, com RMI apurada na forma
    do art. {{72 / 73, I / 73, III / 39, p.ú.}} da Lei nº 8.213/1991;
-e) o pagamento das parcelas vencidas desde a DIB, com atualização e juros na forma do art. 3º da
-   EC nº 113/2021 (Selic, uma única vez, a partir de 09/12/2021);
+e) o pagamento das parcelas vencidas desde a DIB, com correção monetária e juros de
+   mora pelos critérios vigentes em cada período, na forma do Manual de Orientação de Procedimentos
+   para os Cálculos na Justiça Federal;
 f) **subsidiariamente**, o reconhecimento do direito na categoria de {{categoria alternativa}}, com
    RMI apurada na forma do art. {{}};
 g) **subsidiariamente**, caso se entenda insuficiente o início de prova material, a extinção do

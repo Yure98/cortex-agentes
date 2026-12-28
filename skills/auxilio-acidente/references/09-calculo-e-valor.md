@@ -1,6 +1,6 @@
 # 09. Cálculo do valor, DIB e tributação
 
-> Parâmetros de 2026 usados neste arquivo: salário mínimo R$ 1.621,00 (Decreto 12.797/2025) e
+> Parâmetros de outros anos: `.cortex/parametros.md`. Parâmetros de 2026 usados neste arquivo: salário mínimo R$ 1.621,00 (Decreto 12.797/2025) e
 > teto do RGPS R$ 8.475,55 (Portaria Interministerial MPS/MF nº 13, de 09/01/2026). Reconfirme os
 > valores em janeiro de cada ano antes de usar em peça ou em simulação para cliente.
 
@@ -71,7 +71,7 @@ Competencias vencidas ate hoje: ... meses
 Retroativo bruto estimado: R$ ...........
 Prescricao quinquenal atinge: [nada | competencias anteriores a ..../..../....]
 Observacao: valores estimados, sujeitos a confirmacao do salario de beneficio pelo INSS,
-correcao monetaria e juros.
+correcao monetaria e juros (criterios por periodo em .cortex/parametros.md).
 ```
 
 Confira com `python scripts/calculadora_auxilio_acidente.py rmi --base <valor>`.

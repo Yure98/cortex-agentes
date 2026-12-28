@@ -1,17 +1,16 @@
 # Regras e Fórmulas de Cálculo Previdenciário
 
-## Valores de Referência 2026
+## Valores de Referência
 
-| Item | Valor |
-|------|-------|
-| Salário Mínimo | R$ 1.621,00 |
-| Teto do INSS | R$ 8.475,55 |
-| Limite BPC/LOAS (1/4 SM per capita) | R$ 405,25 |
-| Data-marco da Reforma | 13/11/2019 |
-| Pontos 2026 — Mulher | 93 pontos |
-| Pontos 2026 — Homem | 103 pontos |
-| Idade progressiva 2026 — Mulher | 59 anos e 6 meses |
-| Idade progressiva 2026 — Homem | 64 anos e 6 meses |
+| Item | 2026 | 2027 |
+|------|------|------|
+| Salário Mínimo | R$ 1.621,00 | R$ 1.743,00 |
+| Teto do INSS | R$ 8.475,55 | [CONFERIR] portaria pendente em 28/12/2026 |
+| Limite BPC/LOAS (1/4 SM per capita) | R$ 405,25 | R$ 435,75 |
+| Pontos, mulher e homem | 93 e 103 | 94 e 104 |
+| Idade progressiva, mulher e homem | 59 anos e 6 meses; 64 anos e 6 meses | 60 anos; 65 anos |
+
+Data-marco da Reforma: 13/11/2019. Fontes em `.cortex/parametros.md`.
 
 > **IMPORTANTE:** Sempre confirme esses valores com o usuário. Podem ter sido atualizados
 > após a criação desta skill. Para o teto do INSS e salário mínimo do ano corrente,
@@ -92,9 +91,9 @@ RMI = Média dos 80% maiores salários de contribuição
 
 ### a) Regra de Pontos
 
-**Requisito 2026:**
-- Mulher: 93 pontos + mínimo 30 anos de contribuição
-- Homem: 103 pontos + mínimo 35 anos de contribuição
+**Requisito em 2026 e 2027:**
+- Mulher: 93 e 94 pontos + mínimo 30 anos de contribuição
+- Homem: 103 e 104 pontos + mínimo 35 anos de contribuição
 
 **Progressão anual:** +1 ponto por ano
 - Limite final: 100 pontos (mulher) / 105 pontos (homem)
@@ -110,9 +109,9 @@ Exemplo: Mulher com 30 anos de contribuição → 60% + 2% × 15 = 60% + 30% = 9
 
 ### b) Idade Mínima Progressiva
 
-**Requisito 2026:**
-- Mulher: 59 anos e 6 meses + 30 anos de contribuição
-- Homem: 64 anos e 6 meses + 35 anos de contribuição
+**Requisito em 2026 e 2027:**
+- Mulher: 59 anos e 6 meses; 60 anos + 30 anos de contribuição
+- Homem: 64 anos e 6 meses; 65 anos + 35 anos de contribuição
 
 **Progressão anual:** +6 meses por ano
 - Limite final: 62 anos (mulher) / 65 anos (homem)
@@ -140,7 +139,8 @@ RMI = Média de 100% dos salários × Fator Previdenciário
 **Requisito:**
 - Idade mínima: 57 anos (mulher) / 60 anos (homem)
 - Tempo mínimo: 30 anos (mulher) / 35 anos (homem)
-- + dobro do tempo que faltava em 13/11/2019
+- + período adicional igual ao tempo que faltava em 13/11/2019
+- Exemplo: homem com 30 anos na data da reforma faltavam 5; cumpre 35 + 5 = 40 anos
 
 **Cálculo da RMI:**
 ```
@@ -175,11 +175,13 @@ RMI = Média de 100% dos salários × (60% + 2% por ano excedente a 15F / 20H)
 
 ### b) Aposentadoria Especial (definitiva)
 
-| Tempo especial | Idade mínima |
-|---------------|--------------|
-| 25 anos | 60 anos de idade |
-| 20 anos | 58 anos de idade |
-| 15 anos | 55 anos de idade |
+| Tempo especial | Idade mínima prevista na EC 103/2019 | Situação |
+|---------------|--------------|--------------|
+| 25 anos | 60 anos | Afastada pelo STF na ADI 6309 |
+| 20 anos | 58 anos | Afastada pelo STF na ADI 6309 |
+| 15 anos | 55 anos | Afastada pelo STF na ADI 6309 |
+
+O INSS pode ainda negar pela idade. Conferir recursos pendentes e modulação antes de fundamentar.
 
 ---
 
@@ -255,9 +257,9 @@ RMI = Média de 100% × 100%
 **Requisitos:**
 - Idoso: 65 anos ou mais
 - Pessoa com Deficiência: deficiência de longo prazo (impedimentos por 2+ anos)
-- Renda per capita familiar: máximo 1/4 do salário mínimo (R$ 405,25 em 2026)
+- Renda per capita familiar: máximo 1/4 do salário mínimo (R$ 405,25 em 2026; R$ 435,75 em 2027)
 
-**Valor:** 1 salário mínimo (R$ 1.621,00 em 2026)
+**Valor:** 1 salário mínimo (R$ 1.621,00 em 2026; R$ 1.743,00 em 2027)
 
 **Observações:**
 - Não exige nenhum período de contribuição
@@ -364,7 +366,7 @@ competência. Salários acima do teto são limitados ao teto.
 
 Após cessar as contribuições, o segurado mantém a qualidade por:
 - **12 meses:** regra geral
-- **24 meses:** mais de 120 contribuições sem perda intercalada, conforme art. 15, §1º
+- **24 meses:** mais de 120 contribuições sem perda intercalada, conforme art. 15, §1º. Cumprido uma vez, o direito à prorrogação se incorpora e pode ser usado de novo (Tema 1.352/STJ)
 - **Até 36 meses:** extensão por desemprego involuntário comprovado quando cabível, cumulada com o §1º; ausência de vínculos no CNIS não é prova suficiente. Facultativo: regra própria de seis meses, sem somar essas extensões automaticamente.
 
 Após o período de graça, perde a qualidade de segurado e perde a proteção previdenciária

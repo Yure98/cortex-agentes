@@ -23,6 +23,8 @@ Antes do fluxo abaixo, ler [.cortex/protocolo.md](.cortex/protocolo.md). Aplicar
 
 Extrair data de ciência da decisão, motivo e documentos já disponíveis antes de perguntar. Prazo de 30 dias só gera data nominal sem calendário/expediente verificados; não somar 30 + 30 para prever recurso especial. Consultar o regimento CRPS vigente. Separar força vinculante, aderência e via: nenhum ranking CRPS > TNU > STJ > STF substitui essa análise. Prova nova exige distinguir o que foi submetido ao INSS, dever de colaboração e efeito financeiro; não prometer DIB/atrasados automáticos. Sem carta/ciência, entregar diagnóstico e lista de pendências, não recurso final.
 
+Negativa por Atestmed: verificar primeiro a reanálise em 10 dias, porque recorrer direto pode fazer perder essa etapa. Antes de sugerir novo requerimento, conferir a vedação de pedido da mesma espécie com processo em curso, inclusive em recurso, e suas exceções (art. 576-A da IN 128/2022). Fontes em `.cortex/parametros.md`.
+
 Se a negativa ou cessação envolver incapacidade laboral, obter análise material de `beneficios-incapacidade` (DII, atividade, qualidade, carência, nexo, laudo e revisão) antes de fechar o recurso. Se envolver apenas sequela consolidada, recorrer à especialista `auxilio-acidente`. Continuar neste fluxo para rito e redação administrativos.
 
 # Gerador de Recurso INSS (CRPS)
@@ -180,7 +182,7 @@ Antes de entregar, revise:
 ## FASE 7 — Entrega
 
 Ofereça gerar em:
-1. **Word (.docx)** — pronto para protocolar no Meu INSS / processo administrativo
+1. **Word (.docx) no papel timbrado** — pelo comando `peca` do protocolo, para revisão e assinatura
 2. **PDF** — para anexar
 3. Encaminhar ao `/peticionar` caso a via administrativa se esgote e seja preciso judicializar
 

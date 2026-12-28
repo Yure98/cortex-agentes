@@ -157,7 +157,7 @@ class CoordinatorInstallTests(unittest.TestCase):
             dest=Path(temp)/'claude'
             ins.install(dest)
             self.assertTrue((dest/'commands/prev.md').is_file())
-            self.assertEqual(len(list((dest/'skills').glob('*/SKILL.md'))),14)
+            self.assertEqual(len(list((dest/'skills').glob('*/SKILL.md'))),15)
             self.assertTrue((dest/'commands/incapacidade.md').is_file())
             for name in ('bpc','especial','rural'):
                 self.assertTrue((dest/'commands'/f'{name}.md').is_file())

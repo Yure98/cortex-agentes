@@ -3,7 +3,7 @@
 Complementa `references/09-calculo-duracao.md`. Aqui está a camada que o INSS mais erra e que o
 cliente mais precisa entender antes de assinar contrato.
 
-> Parâmetros de 2026: salário mínimo **R$ 1.621,00** (Decreto 12.797/2025) e teto do RGPS
+> Parâmetros de 2027 e critérios de atrasados: `.cortex/parametros.md`. Parâmetros de 2026: salário mínimo **R$ 1.621,00** (Decreto 12.797/2025) e teto do RGPS
 > **R$ 8.475,55** (Portaria Interministerial MPS/MF nº 13, de 09/01/2026). Reconfirme em janeiro de
 > cada ano antes de usar em peça ou em simulação para cliente. Ver
 > `references/12-vigilancia-normativa.md`.

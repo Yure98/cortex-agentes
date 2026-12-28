@@ -27,8 +27,8 @@ Use `scripts/calculadora_pensao.py` para todos os números. Confira sempre o reg
 **Óbito anterior a 13/11/2019:** 100% do valor da aposentadoria que recebia ou daquela a que teria
 direito, sem a fórmula das cotas.
 
-Referências de valores de 2026 (confirmar antes de usar): salário mínimo R$ 1.621,00 e teto do
-RGPS R$ 8.475,55.
+Referências (confirmar antes de usar): em 2026, salário mínimo R$ 1.621,00 e teto do RGPS
+R$ 8.475,55; em 2027, salário mínimo R$ 1.743,00 e teto [CONFERIR], pendente em 28/12/2026.
 
 ### Exemplo
 Base de R$ 4.000,00, viúva e dois filhos menores:
@@ -140,8 +140,8 @@ Observações práticas:
    e afasta os filtros de duração.
 5. Não reversão de cotas em óbitos anteriores à EC 103/2019, quando a regra era a reversão.
 6. Cessação indevida de cota de filho inválido sem perícia.
-7. Atrasados pagos a menor, sem juros e correção corretos (observar EC 113/2021 e a taxa Selic para
-   débitos da Fazenda Pública).
+7. Atrasados pagos a menor, sem juros e correção corretos: Selic única de dez/2021 a ago/2025; de
+   set/2025 em diante, INPC e taxa legal (`.cortex/parametros.md`).
 
 Prazo: decadência de 10 anos para revisão do ato de concessão (art. 103) e prescrição quinquenal
 das parcelas.

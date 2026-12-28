@@ -174,8 +174,8 @@ não constrói direito retroativo. Antecipe esse argumento na peça.
 
 | Parâmetro | Valor 2026 | Fonte |
 |---|---|---|
-| Salário mínimo | R$ 1.621,00 | Decreto 12.797/2025 |
-| Teto do RGPS | R$ 8.475,55 | Portaria Interministerial MPS/MF nº 13, de 09/01/2026 |
+| Salário mínimo | 2026: R$ 1.621,00. 2027: R$ 1.743,00 | Decreto 12.797/2025. Decreto 13.219/2026 |
+| Teto do RGPS | 2026: R$ 8.475,55. 2027: [CONFERIR] | Portaria Interministerial MPS/MF nº 13, de 09/01/2026. Portaria de 2027 pendente em 28/12/2026 |
 | Alçada do JEF | 60 salários mínimos = R$ 97.260,00 | Lei 10.259/2001 |
 | Prazo de recurso ao CRPS | 30 dias da ciência | RI/CRPS |
 | Embargos de declaração no CRPS | 10 dias | RI/CRPS |

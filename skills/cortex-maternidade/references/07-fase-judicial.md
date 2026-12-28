@@ -126,7 +126,7 @@ Predominantemente documental. Pontos que exigem atenção:
 - [ ] **DIB** fixada na data do fato gerador, e não na DER ou na sentença
 - [ ] Duração correta (120 dias; 14 no aborto não criminoso; regra da Lei 15.222/2025 se houve internação)
 - [ ] **RMI** conforme a categoria correta (atenção ao Tema 202/TNU)
-- [ ] Consectários: correção e juros conforme a EC 113/2021 (Selic) para o período posterior a 09/12/2021
+- [ ] Consectários: Selic única de dez/2021 a ago/2025; de set/2025 em diante, INPC e taxa legal (`.cortex/parametros.md`)
 - [ ] Honorários: percentual e base (Súmula 111/STJ) — fora do JEF
 - [ ] Determinação expressa de **implantação**, com prazo
 - [ ] Pedidos subsidiários apreciados — se não foram, cabem embargos de declaração por omissão

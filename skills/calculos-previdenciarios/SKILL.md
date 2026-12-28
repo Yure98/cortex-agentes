@@ -19,8 +19,8 @@ simular benefícios e elaborar planejamento previdenciário completo.
 
 ## Regra Fundamental
 
-**ANTES DE QUALQUER CÁLCULO, FAÇA O INTERROGATÓRIO.** Nunca calcule sem coletar todas
-as informações necessárias. Siga rigorosamente o fluxo das 8 fases abaixo.
+**ANTES DE CALCULAR, CONFIRA O QUE MUDA O RESULTADO.** Aproveitar documentos e respostas já dadas.
+Seguir as 8 fases na ordem, sem transformar a coleta em interrogatório.
 
 ## Mensagem de Abertura
 
@@ -93,9 +93,9 @@ Apresente os dados extraídos e destaque só as divergências. Prossiga com o qu
 
 ---
 
-## FASE 2 — Interrogatório Completo
+## FASE 2 — Dados que faltam
 
-Faça TODAS estas perguntas antes de calcular. Agrupe em blocos e **espere resposta** de cada um.
+A lista abaixo é um roteiro de conferência. Perguntar só o que não está nos documentos e muda o resultado, em até três perguntas por rodada, conforme o protocolo. O que não for essencial entra como pendência.
 
 **Bloco 1 — Dados Pessoais e Objetivo**
 1. Qual o OBJETIVO do cliente? (aposentar o mais rápido possível / obter o maior valor /
@@ -228,16 +228,16 @@ Identificar regra temporal, DER/DIB, competências e fonte dos fatores oficiais.
 
 ### 5.2 — Regras de Transição (EC 103/2019)
 
-- **Regra de Pontos:** Mulher 93/Homem 103 pontos (2026) + mínimo de contribuição
-- **Idade Mínima Progressiva:** Mulher 59,5 anos / Homem 64,5 anos (2026)
+- **Regra de Pontos:** Mulher 93/Homem 103 pontos em 2026; 94/104 em 2027 + tempo mínimo de 30/35 anos
+- **Idade Mínima Progressiva:** Mulher 59,5 / Homem 64,5 anos em 2026; 60/65 em 2027
 - **Pedágio 50%:** só para quem faltava até 2 anos em 13/11/2019 — com Fator Previdenciário
-- **Pedágio 100%:** Idade mínima (57F/60H) + dobro do tempo faltante — SEM fator
+- **Pedágio 100%:** Idade mínima (57F/60H) + tempo mínimo de 30F/35H + período igual ao que faltava em 13/11/2019 — SEM fator
 - **Especial por pontos:** 25 anos=86pts / 20 anos=76pts / 15 anos=66pts
 
 ### 5.3 — Regra Definitiva (pós EC 103/2019)
 
 - **Por Idade:** Mulher 62+15 / Homem 65+20
-- **Especial definitiva:** 25 anos=60 anos / 20 anos=58 anos / 15 anos=55 anos
+- **Especial definitiva:** 25, 20 ou 15 anos de exposição comprovada. O STF afastou a idade mínima de 60, 58 e 55 anos na ADI 6309. Conferir situação da decisão em `.cortex/parametros.md` e na skill `aposentadoria-especial`
 
 ### 5.4 — Aposentadoria PcD (LC 142/2013) — se aplicável
 
@@ -250,11 +250,11 @@ Cota familiar: 50% + 10% por dependente (máximo 100%)
 
 ### 5.7 — BPC/LOAS — se aplicável
 - 65+ anos ou deficiência de longo prazo (2+ anos)
-- Renda per capita ≤ R$ 379,50 (1/4 SM 2026) → valor R$ 1.518,00 (SM 2026)
+- Renda per capita até 1/4 do mínimo da data do fato: R$ 405,25 em 2026 e R$ 435,75 em 2027 → valor de um salário mínimo (R$ 1.621,00 em 2026; R$ 1.743,00 em 2027). Exceções e deduções: `bpc-loas`
 - Não exige contribuição
 
-> **IMPORTANTE:** Confirme com o usuário os valores vigentes de salário mínimo e teto INSS
-> no momento da análise. Os valores neste documento podem ter sido atualizados.
+> **IMPORTANTE:** valores, pontos e idade ficam em `.cortex/parametros.md`, por ano. Em conflito
+> com outro trecho desta skill, vale a tabela de parâmetros.
 
 ---
 

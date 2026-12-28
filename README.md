@@ -1,4 +1,4 @@
-# 🧠 Cortex 2.2 — Yure Digital
+# 🧠 Cortex 2.3 | Yure Digital
 
 Transforme o **Claude** numa equipe previdenciária completa. Agentes especializados
 que redigem petições, analisam CNIS, decidem a melhor aposentadoria, geram recursos ao INSS
@@ -12,11 +12,16 @@ Ambiente-alvo: **Claude Code**. Compatibilidade com Cowork ainda não validada.
 
 **Propriedade intelectual da Yure Digital. Compartilhamento, redistribuição ou revenda sem autorização prévia e expressa são proibidos.** Ver [LICENSE](LICENSE).
 
-1. Baixe o ZIP desta versão pelo botão **Code → Download ZIP** e **extraia tudo** antes de executar.
-2. No Windows, abra **INSTALAR-CORTEX-WINDOWS.cmd** com dois cliques. No Mac/Linux, execute `bash install.sh` na pasta extraída.
-3. O instalador verifica Python 3.10+, identifica a instalação anterior no destino escolhido e instala ou substitui as **14 skills** (coordenador e 13 especialistas) e seus comandos pelos arquivos do Cortex 2.2. Não é preciso desinstalar a versão anterior nem copiar pastas manualmente.
-4. Um backup preserva os arquivos substituídos, inclusive personalizações. Arquivos antigos dentro das pastas Cortex deixam de ficar ativos; skills de terceiros não são removidas.
-5. Ao terminar, abra uma nova sessão do Claude Code e digite `/prev`, seguido do caso. Se faltarem pré-requisitos, o instalador informa o próximo passo; não instala Python ou Claude silenciosamente.
+1. Baixe o ZIP e **extraia tudo** antes de abrir.
+2. No Windows, abra **INSTALAR-CORTEX.bat**. No Mac/Linux, execute `bash install.sh` na pasta extraída.
+3. A primeira tela é a **configuração do escritório**: nome, OAB, vara mais frequente, papel timbrado, contatos e peças de referência. Nada é instalado antes disso. Cancelar não altera o computador.
+4. Depois, o instalador verifica o que falta. Com a sua autorização na tela, baixa o Python do python.org, confere a assinatura do arquivo e instala o Claude Code pelo instalador oficial.
+5. Instala ou substitui as **15 skills** (coordenador, configuração do escritório e 13 especialistas) e seus comandos. O backup preserva os arquivos substituídos. Skills de terceiros não são removidas.
+6. Abra o atalho **Cortex**, entre na sua conta do Claude e digite `/prev`, seguido do caso. Para mudar os dados do escritório, use `/configurar`.
+
+No Mac/Linux, a configuração é feita na conversa, no primeiro `/prev` ou com `/configurar`.
+
+Os dados do escritório ficam na pasta `Cortex` do usuário: `escritorio.json`, `papel-timbrado.docx`, `Modelos`, `Pecas` e `Casos`. Uma atualização não apaga essa pasta.
 
 Destino padrão: pasta `.claude` do usuário que executa o instalador. Para outra conta ou instalação por projeto, execute no usuário correto ou informe `--dest CAMINHO_DA_PASTA_CLAUDE`. Cópias antigas em outros projetos, perfis ou pastas renomeadas não são apagadas por varredura indiscriminada. Execute a atualização em cada destino utilizado. Feche sessões do Claude que estejam usando as skills durante a atualização.
 
@@ -32,7 +37,7 @@ cd cortex-agentes
 
 ### 2. Rode o instalador
 
-**Windows (PowerShell):**
+**Windows (PowerShell), só as skills, sem a janela:**
 ```powershell
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
@@ -44,7 +49,7 @@ bash install.sh
 
 ### 3. Reinicie o Claude Code e teste
 ```
-/prev   /bpc   /especial   /rural   /incapacidade   /auxiliodoenca   /cnis   /peticionar   /decisor   /recurso   /raio-x   /pcd   /maternidade   /pensaopormorte   /auxilioacidente
+/prev   /configurar   /bpc   /especial   /rural   /incapacidade   /auxiliodoenca   /cnis   /peticionar   /decisor   /recurso   /raio-x   /pcd   /maternidade   /pensaopormorte   /auxilioacidente
 ```
 
 Pronto. Os agentes estão instalados e prontos para usar. ✅
@@ -98,7 +103,7 @@ Copia para a sua pasta do Claude:
 - `skills/*` → `~/.claude/skills/`
 - `commands/*` → `~/.claude/commands/`
 
-Nada além disso. Para desinstalar, basta apagar essas pastas.
+No Windows, o INSTALAR-CORTEX.bat também cria a pasta `Cortex` do escritório e o atalho. Para desinstalar, apague as pastas das skills do Cortex, os comandos dele e o atalho. A pasta `Cortex` guarda as suas peças: só apague se não precisar mais delas.
 
 ---
 
@@ -130,7 +135,7 @@ Para manutenção: editar o núcleo em `core/`, executar `python3 scripts/sync_c
 
 ## Uma porta de entrada: `/prev`
 
-Depois de instalar esta versão, use `/prev` seguido do relato e do objetivo. O coordenador seleciona e executa a especialista adequada na mesma conversa; se precisar de mais de uma, organiza a sequência e reaproveita o dossiê. Os comandos individuais continuam disponíveis. O pacote tem **14 skills: um coordenador e 13 especialistas**. Para BPC/LOAS vai a `bpc-loas`; exposição nociva/PPP a `aposentadoria-especial`; prova rural e pescador a `segurado-especial-rural`; incapacidade laboral a `beneficios-incapacidade`; sequela consolidada com redução vai a `auxilio-acidente`.
+Depois de instalar esta versão, use `/prev` seguido do relato e do objetivo. O coordenador seleciona e executa a especialista adequada na mesma conversa; se precisar de mais de uma, organiza a sequência e reaproveita o dossiê. Os comandos individuais continuam disponíveis. O pacote tem **15 skills: um coordenador, a configuração do escritório e 13 especialistas**. Para BPC/LOAS vai a `bpc-loas`; exposição nociva/PPP a `aposentadoria-especial`; prova rural e pescador a `segurado-especial-rural`; incapacidade laboral a `beneficios-incapacidade`; sequela consolidada com redução vai a `auxilio-acidente`.
 
 Exemplos:
 

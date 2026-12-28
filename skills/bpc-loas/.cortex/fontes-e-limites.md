@@ -1,13 +1,13 @@
 # Fontes do núcleo e limites de atualização
 
-Revisão técnica: 24/09/2026. Conferir redação/vigência aplicável ao evento em cada caso, inclusive alterações posteriores. Este registro não substitui o registro de fontes do caso.
+Revisão técnica: 28/12/2026. Valores por ano, atrasados e mudanças recentes: [parametros.md](parametros.md). Conferir redação/vigência aplicável ao evento em cada caso, inclusive alterações posteriores. Este registro não substitui o registro de fontes do caso.
 
 | Fonte primária | Recorte empregado |
 |---|---|
 | [Lei 8.213, de 24/07/1991](https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm) | Arts. 15 (qualidade), 25/55 (carência/tempo), 72/73 (maternidade), 74/77 (pensão), 86 (auxílio-acidente). Distinguir redações históricas; art. 79 revogado. |
 | [LC 142, de 08/05/2013](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp142.htm) | Arts. 3º, 8º e 9º: modalidade PCD, coeficiente e fator favorável; não resolve por si a controvérsia da média pós-reforma. |
 | [EC 103, de 12/11/2019, publicada em 13/11/2019](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm) | Arts. 16/17/20/23/24/26: transições, pensão, acumulação e coeficientes. |
-| [Tabela oficial de contribuição INSS](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal) | Parâmetros 2026: piso 1.621,00 e teto 8.475,55. Não são parâmetros históricos universais. |
+| [Tabela oficial de contribuição INSS](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal) | Parâmetros 2026: piso 1.621,00 e teto 8.475,55. Não valem para 2027 nem para fatos antigos. |
 | [Lei 13.183, de 04/11/2015](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13183.htm) | Prazo de 90 dias para DIB no óbito a partir de 05/11/2015; evitar aplicar 30 dias a todo óbito anterior a 2019. |
 | [Súmulas TNU — CJF](https://www.cjf.jus.br/phpdoc/virtus/listaSumulas.php) | Conferir texto integral de 68, 77 e 78; não usar ementas trocadas. |
 | [Tema 389/TNU](https://www.cjf.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/temas-representativos/tema-389) | Média PCD pós-reforma: pendência de julgamento identificada na auditoria; consultar status antes de fundamentar. |

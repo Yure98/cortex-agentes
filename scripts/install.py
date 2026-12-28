@@ -2,8 +2,9 @@
 """Instalação recuperável das skills Cortex, sem alterar skills de terceiros."""
 import argparse
 import json
-import shutil
 import os
+import re
+import shutil
 import stat
 import sys
 import tempfile
@@ -50,6 +51,18 @@ def copy(src, dst):
         shutil.copy2(src, dst)
 
 
+def ajustar_python(raiz):
+    """No Windows, python3 costuma ser só um atalho da loja. Grava nas instruções o Python que rodou a instalação."""
+    if sys.platform != 'win32':
+        return
+    exe = '"' + Path(sys.executable).as_posix() + '" '
+    for p in raiz.rglob('*.md'):
+        texto = p.read_text(encoding='utf-8')
+        novo = re.sub(r'(?<![\w/."-])python3? (?=[\w./~-]+\.py\b)', lambda m: exe, texto)
+        if novo != texto:
+            p.write_text(novo, encoding='utf-8', newline='\n')
+
+
 def safe_target(dest, rel):
     if rel not in entries():
         raise ValueError('caminho não pertence ao manifesto Cortex: ' + str(rel))
@@ -84,11 +97,11 @@ def _install(dest):
     dest.mkdir(parents=True, exist_ok=True)
     paths = entries()
     if {p.parent.name for p in (ROOT / 'skills').glob('*/SKILL.md')} != {
-        'prev', 'aposentadoria-pcd', 'aposentadoria-especial', 'auxilio-acidente', 'beneficios-incapacidade', 'bpc-loas', 'calculos-previdenciarios',
+        'prev', 'configurar-escritorio', 'aposentadoria-pcd', 'aposentadoria-especial', 'auxilio-acidente', 'beneficios-incapacidade', 'bpc-loas', 'calculos-previdenciarios',
         'cortex-maternidade', 'decisor-aposentadoria', 'estagiario-peticoes',
         'pensao-por-morte', 'raio-x-cnis', 'recurso-inss', 'segurado-especial-rural'
     }:
-        raise ValueError('pacote incompleto: esperado coordenador prev e treze especialistas')
+        raise ValueError('pacote incompleto: esperado prev, configurar-escritorio e treze especialistas')
     for rel in paths:
         safe_target(dest, rel)
         if rel.parts[0] == 'skills' and not (ROOT / rel / '.cortex/protocolo.md').is_file():
@@ -111,6 +124,7 @@ def _install(dest):
             manifest['arquivos'].append({'path': rel.as_posix(), 'existia': exists})
             if exists:
                 copy(dest / rel, backup / 'anterior' / rel)
+        ajustar_python(stage)
         (backup / 'manifest.json').write_text(json.dumps(manifest, indent=2), encoding='utf-8')
         print('Backup pronto: ' + str(backup))
         changed = []
@@ -161,11 +175,11 @@ def main():
             print('Versão anterior restaurada.')
         else:
             backup = install(a.dest)
-            print('Cortex ' + VERSION + ' instalado. Coordenador /prev e treze especialistas instalados. Abra uma nova sessão do Claude Code e use /prev seguido do caso.')
+            print('Cortex ' + VERSION + ' instalado: /prev, /configurar e treze especialistas. No primeiro acesso, a configuração do escritório vem antes do caso.')
             if shutil.which('claude') is None:
                 print('Claude Code nao foi localizado no PATH. Se ainda nao estiver instalado, consulte https://code.claude.com/docs/en/setup e entre na sua conta antes de usar /prev.')
             print('Backup das personalizações e versão anterior: ' + str(backup))
-            print('Para restaurar: python3 scripts/install.py --dest "' + str(a.dest) + '" --restore "' + str(backup) + '"')
+            print('Para restaurar: python scripts/install.py --dest "' + str(a.dest) + '" --restore "' + str(backup) + '"')
     except (ValueError, OSError) as e:
         p.exit(1, 'Instalação não concluída: ' + str(e) + '\n')
 

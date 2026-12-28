@@ -4,8 +4,8 @@
 
 | Parâmetro | Valor |
 |---|---|
-| Salário mínimo | R$ 1.621,00 (Decreto 12.797/2025) |
-| Teto do RGPS | R$ 8.475,55 (Portaria Interministerial MPS/MF nº 13, de 09/01/2026) |
+| Salário mínimo | 2026: R$ 1.621,00 (Decreto 12.797/2025). 2027: R$ 1.743,00 (Decreto 13.219/2026) |
+| Teto do RGPS | 2026: R$ 8.475,55 (Portaria Interministerial MPS/MF nº 13, de 09/01/2026). 2027: [CONFERIR], portaria pendente em 28/12/2026 |
 | Alçada do JEF | 60 SM = R$ 97.260,00 |
 
 Piso constitucional: nenhum benefício substitutivo do salário pode ser inferior ao mínimo
@@ -77,11 +77,15 @@ Use `scripts/diagnostico.py` — a conta é simples e o erro é comum.
 
 | Período | Regra |
 |---|---|
-| Até 08/12/2021 | Correção pelo INPC (Tema 905/STJ, art. 41-A da Lei 8.213/91); juros conforme o entendimento aplicável (Tema 810/STF) |
-| A partir de **09/12/2021** | **EC 113/2021, art. 3º**: incidência, **uma única vez**, até o efetivo pagamento, da **Selic acumulada mensalmente**, englobando correção monetária e juros |
+| Até nov/2021 | Correção pelo INPC (Tema 905/STJ, art. 41-A da Lei 8.213/91); juros conforme a época (Tema 810/STF) |
+| Dez/2021 a ago/2025 | Selic, uma única vez, englobando correção e juros (EC 113/2021, art. 3º) |
+| A partir de **set/2025** | INPC para a correção e **taxa legal** para os juros: Selic com dedução do INPC, aplicada no mês seguinte |
 
-Não cumule Selic com INPC ou com juros autônomos no mesmo período. É erro frequente em planilhas e
-gera impugnação certa pelo INSS, com atraso na RPV.
+Fonte: Manual de Cálculos da Justiça Federal, Resolução CJF 990/2026, item 4.3. Detalhes e ressalvas em
+`.cortex/parametros.md`. O título judicial prevalece.
+
+Dois erros geram impugnação do INSS e atraso na RPV: somar outro índice à Selic entre dez/2021 e ago/2025,
+e manter a Selic única para parcelas a partir de set/2025.
 
 ---
 
@@ -139,5 +143,5 @@ Prazos: concessão em até **30 dias** (art. 73-A, para os pagos pelo INSS); pri
 - [ ] Regra da Lei 15.222/2025 aplicada, se houve internação
 - [ ] DIB correta
 - [ ] Prescrição calculada com a suspensão
-- [ ] Selic única a partir de 09/12/2021, sem cumulação
+- [ ] Selic única só de dez/2021 a ago/2025; de set/2025 em diante, INPC e taxa legal
 - [ ] Honorários sobre a base certa

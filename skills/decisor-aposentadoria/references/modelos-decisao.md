@@ -16,11 +16,11 @@ análise — podem ter mudado.
 | Dir. Adquirido ATC (até 13/11/2019) | — | 30F / 35H | Sim (opcional) | Pode ser o maior valor se média alta |
 | Dir. Adquirido Idade | 60F / 65H | 15 anos | Não | Antecipa para quem tem idade |
 | Pontos | progressiva | 30F / 35H | Não | Equilíbrio valor × tempo |
-| Idade progressiva | 59,5F / 64,5H (2026) | 30F / 35H | Não | Exige tempo mínimo além da idade progressiva |
+| Idade progressiva | 59,5F / 64,5H em 2026; 60F / 65H em 2027 | 30F / 35H | Não | Exige tempo mínimo além da idade progressiva |
 | Pedágio 50% | — | faltava <2 anos em 13/11/2019 | **Sim** | Antecipa, mas fator pode reduzir |
-| Pedágio 100% | 57F / 60H | dobro do que faltava | Não | Valor cheio (100% da média), sem fator |
+| Pedágio 100% | 57F / 60H | 30F / 35H + período igual ao que faltava em 13/11/2019 | Não | Valor cheio (100% da média), sem fator |
 | Idade definitiva | 62F / 65H | 15F / 20H | Não | Última opção, mais lenta |
-| Especial | 55/58/60 | 15/20/25 anos | Não | Antecipa muito se exposição comprovada |
+| Especial | sem idade mínima desde a ADI 6309 (conferir situação) | 15/20/25 anos | Não | Antecipa muito se exposição comprovada |
 | PcD (LC 142/2013) | idade: 55F/60H; tempo: sem idade mínima | tempo varia pelo grau; idade exige 15 anos PCD | Só favorável | Antecipa para deficiência comprovada |
 
 **Regra de bolso para decisão:**

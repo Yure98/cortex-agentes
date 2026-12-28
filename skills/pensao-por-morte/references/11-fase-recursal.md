@@ -92,8 +92,8 @@ resolve a questão. Não junte apenas a carta: junte o processo administrativo c
 - Requerimento de prova testemunhal com rol, sempre que a matéria for rural ou de união estável.
 - Valor da causa calculado com atrasados e 12 parcelas vincendas, com renúncia expressa ao
   excedente a 60 salários mínimos, se for JEF.
-- Juros e correção conforme o regime vigente para a Fazenda Pública (EC 113/2021 e taxa Selic),
-  observados os precedentes aplicáveis.
+- Juros e correção pelos critérios de cada período: Selic única de dez/2021 a ago/2025; de set/2025
+  em diante, INPC e taxa legal (`.cortex/parametros.md`), observado o título judicial.
 
 ### 9. Instrução
 - Audiência: prepare o cliente para descrever a rotina de convivência ou de trabalho rural em

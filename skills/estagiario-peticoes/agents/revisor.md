@@ -35,6 +35,8 @@ Execute cada item e registre: ✅ OK / ❌ FALHA / ⚠️ ATENÇÃO
 - [ ] As seções estão na ordem padrão (Fatos → Direito → Pedidos)?
 - [ ] A petição começa com endereçamento correto ao juízo?
 - [ ] O fechamento ("Nestes termos, pede deferimento") está presente?
+- [ ] Nome, OAB e cidade conferem com a configuração do escritório?
+- [ ] O juízo foi confirmado para este caso, e não copiado da vara mais frequente?
 
 ### Coerência
 - [ ] Os fatos narrados são consistentes com os fornecidos pelo cliente?

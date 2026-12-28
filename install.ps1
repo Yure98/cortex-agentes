@@ -1,4 +1,4 @@
-# Cortex 2.2 - Yure Digital. Instala e atualiza sem exigir administrador.
+# Cortex 2.3 - Yure Digital. Instala so as skills, pelo terminal. Para a instalacao completa, use INSTALAR-CORTEX.bat.
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $installer = Join-Path $root "scripts/install.py"
@@ -45,7 +45,7 @@ if (-not $pythonCommand) {
     Write-Host "1. Baixe por este link direto:"
     Write-Host "   https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe"
     Write-Host "2. Abra o arquivo, marque 'Add python.exe to PATH' e clique em Install Now."
-    Write-Host "3. Feche esta janela e abra INSTALAR-CORTEX-WINDOWS novamente."
+    Write-Host "3. Feche esta janela e rode a instalacao novamente."
     Write-Host ""
     Write-Host "Nada foi alterado no seu computador."
     exit 1
